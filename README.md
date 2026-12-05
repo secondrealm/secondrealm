@@ -13,9 +13,9 @@ I make network art, explore emerging technology, document digital culture, and s
 
 ## Start Here
 
-- 🎨 **[Artwork](https://secondrealm.net/art)** — Network art and creative experimentation.
-- ✍️ **[Writing](https://secondrealm.net/writing)** — Art, technology, and digital culture.
-- 🤖 **[AI](https://secondrealm.net/ai)** — My approach to artificial intelligence.
+- 🎨 **[Artwork](https://secondrealm.art/art)** — Network art and creative experimentation.
+- ✍️ **[Writing](https://secondrealm.art/writing)** — Art, technology, and digital culture.
+- 🤖 **[AI](https://secondrealm.art/ai)** — My approach to artificial intelligence.
 
 ## Open Source & Experiments
 
@@ -30,7 +30,7 @@ I make network art, explore emerging technology, document digital culture, and s
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/-secondrealm.net-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://secondrealm.net)
+[![Website](https://img.shields.io/badge/-secondrealm.art-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://secondrealm.art)
 [![X](https://img.shields.io/badge/-secondrealm-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/secondrealm)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/secondrealm)
 
