@@ -22,8 +22,8 @@ I make network art, explore emerging technology, document digital culture, and s
 - 📖 **[22, a manifesto (sorta)](https://github.com/secondrealm/22)** — A collection of 22 principles, observations, and ideas.
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — A tool for making typographic layouts.
 - 🔁 **[Repetition](https://github.com/secondrealm/repetition)** — A tool for generating typographic repetition.
-- 🔤 **[Fonts](https://github.com/secondrealm/fonts)** — Free hand-drawn web and desktop fonts.
-- 🧱 **[Primitives](https://github.com/secondrealm/primitives-api)** — Ethereum artwork metadata archive.
+- 🔤 **[Fonts](https://github.com/secondrealm/fonts)** — Hand-drawn web and desktop fonts.
+- 🧱 **[Primitives](https://github.com/secondrealm/primitives-api)** — An open vocabulary for computational expression.
 - 👾 **[6h05t](https://github.com/secondrealm/6h05t-net)** — Speculative fiction and experimental worldbuilding.
 
 ## GitHub Activity
