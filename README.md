@@ -17,7 +17,7 @@ I make network art, explore emerging technology, document digital culture, and s
 - ✍️ **[Writing](https://secondrealm.art/writing)** — Art, technology, and digital culture.
 - 🤖 **[AI](https://secondrealm.art/ai)** — My approach to artificial intelligence.
 
-## Projects
+## Tools & Projects
 
 - 📖 **[22, a manifesto (sorta)](https://github.com/secondrealm/22)** — A collection of 22 principles, observations, and ideas.
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — A tool for making typographic layouts.
