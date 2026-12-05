@@ -19,7 +19,7 @@ I make network art, explore emerging technology, document digital culture, and s
 
 ## Tools & Projects
 
-- 📖 **[22](https://github.com/secondrealm/22)** — A collection of 22 principles, observations, and ideas.
+- 📖 **[22](https://github.com/secondrealm/22)** — A manifesto (sorta)
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — A tool for making typographic layouts.
 - 🔁 **[Repetition](https://github.com/secondrealm/repetition)** — A tool for generating typographic repetition.
 - 🔤 **[Fonts](https://github.com/secondrealm/fonts)** — Hand-drawn web and desktop fonts.
