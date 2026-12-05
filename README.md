@@ -17,8 +17,9 @@ I make network art, explore emerging technology, document digital culture, and s
 - ✍️ **[Writing](https://secondrealm.art/writing)** — Art, technology, and digital culture.
 - 🤖 **[AI](https://secondrealm.art/ai)** — My approach to artificial intelligence.
 
-## Open Source & Experiments
+## Projects
 
+- 📖 **[22, a manifesto (sorta)](https://github.com/secondrealm/22)** — A collection of 22 principles, observations, and ideas.
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — A tool for making typographic layouts.
 - 🔁 **[Repetition](https://github.com/secondrealm/repetition)** — A tool for generating typographic repetition.
 - 🔤 **[Fonts](https://github.com/secondrealm/fonts)** — Free hand-drawn web and desktop fonts.
