@@ -20,6 +20,7 @@ I make network art, explore emerging technology, document digital culture, and s
 ## Open Source & Experiments
 
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — A browser-based tool for making typographic art.
+- 🔁 **[Repetition Studio](https://github.com/secondrealm/repetition)** — A browser-based tool for generating typographic art through repetition.
 - 🔤 **[Fonts](https://github.com/secondrealm/fonts)** — Free hand-drawn web and desktop fonts.
 - 🧱 **[Primitives](https://github.com/secondrealm/primitives-api)** — Ethereum artwork metadata archive.
 - 👾 **[6h05t](https://github.com/secondrealm/6h05t-net)** — Speculative fiction and experimental worldbuilding.
