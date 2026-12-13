@@ -1,4 +1,4 @@
-[digital art](https://secondrealm.art)  | [emerging tech](https://secondrealm.github.io) | [very professional](https://www.linkedin.com/in/secondrealm)
+[digital art](https://secondrealm.art)  | [emerging tech](https://secondrealm.github.io) | [very professional](https://www.linkedin.com/in/secondrealm) | [say hello](mailto:secondrealm@gmail.com)
 
 ### Tools & Projects
 
