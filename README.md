@@ -1,6 +1,6 @@
 [making art](https://secondrealm.art)  | [building things](https://secondrealm.github.io) | [socializing](https://x.com/secondrealm) | [very professional](https://www.linkedin.com/in/secondrealm)
 
-## Tools & Projects
+### Tools & Projects
 
 - 📖 **[22](https://github.com/secondrealm/22)** — A manifesto (sorta).
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — A tool for making typographic layouts.
