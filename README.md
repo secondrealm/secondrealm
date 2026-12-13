@@ -1,4 +1,4 @@
-[cxd + emerging tech](https://secondrealm.github.io) | [creative technologist](https://secondrealm.art)  | [very professional](https://www.linkedin.com/in/secondrealm) | [say hello](mailto:secondrealm@gmail.com)
+[cxd + emerging tech](https://secondrealm.github.io) | [creative technologist](https://secondrealm.art)  | [very professional](https://www.linkedin.com/in/secondrealm) | [socializing](https://x.com/secondrealm) | [say hello](mailto:secondrealm@gmail.com)
 
 ### Tools & Projects
 
