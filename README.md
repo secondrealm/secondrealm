@@ -1,4 +1,4 @@
-[making art](https://secondrealm.art)  | [building things](https://secondrealm.github.io) | [very professional](https://www.linkedin.com/in/secondrealm)
+[art studio](https://secondrealm.art)  | [career timeline](https://secondrealm.github.io) | [very professional](https://www.linkedin.com/in/secondrealm)
 
 ### Tools & Projects
 
