@@ -1,3 +1,3 @@
-I make art, build things, and explore emerging technology.
+I make art, build things, and explore emerging tech.
 
 [art + tech](https://secondrealm.art) | [socialize](https://x.com/secondrealm) | [very professional](https://secondrealm.github.io)
