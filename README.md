@@ -1,4 +1,4 @@
-[art studio](https://secondrealm.art)  | [career timeline](https://secondrealm.github.io) | [very professional](https://www.linkedin.com/in/secondrealm)
+[digital art](https://secondrealm.art)  | [emerging tech](https://secondrealm.github.io) | [very professional](https://www.linkedin.com/in/secondrealm)
 
 ### Tools & Projects
 
