@@ -1,4 +1,4 @@
-[Art + Tech](https://secondrealm.art) | [Career Timeline](https://secondrealm.github.io) | [Professional](https://www.linkedin.com/in/secondrealm) | [Email](mailto:secondrealm@gmail.com)
+[Art + Tech](https://secondrealm.art) • [Career Timeline](https://secondrealm.github.io) • [Professional](https://www.linkedin.com/in/secondrealm) • [Email](mailto:secondrealm@gmail.com)
 
 ### Tools & Projects
 
