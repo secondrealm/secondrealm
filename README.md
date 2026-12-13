@@ -1,4 +1,4 @@
-[Art + Tech](https://secondrealm.art) • [Career](https://secondrealm.github.io) • [Socialize](https://x.com/secondrealm) • [Very Professional](https://www.linkedin.com/in/secondrealm) • [Say Hello](mailto:secondrealm@gmail.com)
+[Art + Tech](https://secondrealm.art) • [Career Profile](https://secondrealm.github.io) • [Socialize](https://x.com/secondrealm) • [Very Professional](https://www.linkedin.com/in/secondrealm) • [Say Hello](mailto:secondrealm@gmail.com)
 
 ### Tools & Projects
 
