@@ -6,7 +6,7 @@
 - 🏈 **[Subway Alumni](https://subwayalumni.com)** — Notre Dame football dashboard with automated news briefs.
 - 👨🏻‍🔬 **[Future of Work Lab](https://github.com/secondrealm/future-of-work-lab)** — Research exploring the human experience of AI in the workplace.
 - 🧱 **[Primitives](https://github.com/secondrealm/primitives)** — Open dataset and API for computational expression.
-- 📖 **[22](https://github.com/secondrealm/22)** — Digital booklet of 22 personal principles, observations, and ideas.
+- 📖 **[22, A manifesto (sorta)](https://github.com/secondrealm/22)** — Digital booklet of 22 personal principles, observations, and ideas.
 - 👾 **[6h05t](https://github.com/secondrealm/6h05t-net)** — Speculative fiction and world building with AI.
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — Browser-based typographic layout tool.
 - 🔁 **[Repetition](https://github.com/secondrealm/repetition)** — Generative typography tool.
