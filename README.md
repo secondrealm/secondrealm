@@ -4,6 +4,7 @@
 
 - 🎨 **[Second Realm](https://secondrealm.art)** — Portfolio of my work in blockchain and AI.
 - 🏈 **[Subway Alumni](https://subwayalumni.com)** — Notre Dame football dashboard with automated news briefs.
+- ⚾️ **[Subway Alumni](https://baseballamps.com)** — Covering baseball analytics, metrics, performance, and statistics.
 - 👨🏻‍🔬 **[Future of Work Lab](https://github.com/secondrealm/future-of-work-lab)** — Research exploring the human experience of AI in the workplace.
 - 🧱 **[Primitives](https://github.com/secondrealm/primitives)** — Open dataset and API for computational expression.
 - 📖 **[22, A manifesto (sorta)](https://github.com/secondrealm/22)** — Digital booklet of 22 personal principles, observations, and ideas.
