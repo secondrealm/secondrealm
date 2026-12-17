@@ -8,7 +8,7 @@
 ### Art + Tech
 
 - 🎨 **[Second Realm](https://secondrealm.art)** — Portfolio of my work in blockchain and AI.
-- 👨🏻‍🔬 **[Future of Work Lab](https://github.com/secondrealm/future-of-work-lab)** — Research exploring the human experience of AI in the workplace.
+- 👨🏻‍🔬 **[Future of Work Lab](https://github.com/secondrealm/future-of-work-lab)** — Researching the human experience of AI in the workplace.
 - 🧱 **[Primitives](https://github.com/secondrealm/primitives)** — Open dataset and API for computational expression.
 - 🖋️ **[TYPE](https://github.com/secondrealm/type)** — Browser-based typographic layout tool.
 - 🔁 **[Repetition](https://github.com/secondrealm/repetition)** — Generative typography tool.
