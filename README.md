@@ -3,6 +3,7 @@
 ### Productivity
 
 - 🟢 **[dotTXT](https://dottxt.app)** — The dead-simple text editor.
+- 📖 **[22, A manifesto (sorta)](https://github.com/secondrealm/22)** — Digital booklet of 22 personal principles, observations, and ideas.
 
 ### Art + Tech
 
@@ -14,7 +15,6 @@
 - 🔤 **[Fonts](https://github.com/secondrealm/fonts)** — Collection of hand-drawn web and desktop typefaces.
 - 📰 **[LLM News Brief](https://github.com/secondrealm/llm-news-brief)** — Open-source starter kit for automated news curation with AI.
 - 👾 **[6h05t](https://github.com/secondrealm/6h05t-net)** — Speculative fiction and world building with AI.
-- 📖 **[22, A manifesto (sorta)](https://github.com/secondrealm/22)** — Digital booklet of 22 personal principles, observations, and ideas.
 
 ### Sports
 
