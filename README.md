@@ -2,7 +2,7 @@
 
 ### Productivity
 
-- 🟢 **[dotTXT](https://dottxt.app)** — The dead-simple text editor.
+- 🟢 **[dotTXT](https://github.com/secondrealm/dot-txt)** — The dead-simple text editor.
 - 📖 **[22, A manifesto (sorta)](https://github.com/secondrealm/22)** — Digital booklet of 22 personal principles, observations, and ideas.
 
 ### Art + Tech
