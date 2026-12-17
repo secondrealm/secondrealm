@@ -1,5 +1,9 @@
 [Art + Tech](https://secondrealm.art) • [Career Profile](https://secondrealm.github.io) • [Socialize](https://x.com/secondrealm) • [Very Professional](https://www.linkedin.com/in/secondrealm) • [Say Hello](mailto:secondrealm@gmail.com)
 
+### Productivity
+
+- 🟢 **[dotTXT](https://dottxt.app)** — The dead-simple text editor.
+
 ### Art + Tech
 
 - 🎨 **[Second Realm](https://secondrealm.art)** — Portfolio of my work in blockchain and AI.
