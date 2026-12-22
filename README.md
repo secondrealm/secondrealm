@@ -11,7 +11,7 @@
 
 ### Tools + Ideas
 
-- ✍️ **[Microblog](https://github.com/secondrealm/microblog)** — Self-hosted blog for short notes and longer Markdown posts.
+- ✍️ **[Microblog](https://github.com/secondrealm/microblog)** — A self-hosted publishing tool I built for the Writing section of [this site](https://www.secondrealm.com/blog). I use the same editor to publish quick notes and longer Markdown posts in one chronological feed.
 - 🟢 **[dotTXT](https://dottxt.app/)** — The dead-simple text editor.
 - 👨🏻‍🔬 **[Future of Work Lab](https://github.com/secondrealm/future-of-work-lab)** — Researching the human experience of AI in the workplace.
 - 📰 **[LLM News Brief](https://github.com/secondrealm/llm-news-brief)** — Starter kit for automated news curation with AI.
