@@ -11,6 +11,7 @@
 ### Tools + Ideas
 
 - ❤️ **[Pixel Icons](https://pixelicons.art/)** — 1,100 little icons for the World Wide Web and a [pixel editor](https://pixelicons.art/editor) to draw your own.
+- 🖥️ **[The Help Menu](https://thehelpmenu.com/)** — An AI-driven recommendation engine for one, disguised as a ’90s intranet portal.
 - 🛜 **[Microblog](https://github.com/secondrealm/microblog)** — Self-hosted blog for quick notes and longer posts.
 - 🗒️ **[dotTXT](https://dottxt.app/)** — The dead-simple text editor.
 - 👨🏻‍🔬 **[Future of Work Lab](https://github.com/secondrealm/future-of-work-lab)** — Researching the human experience of AI in the workplace.
