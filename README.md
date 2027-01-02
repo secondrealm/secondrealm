@@ -22,5 +22,5 @@
 ### Sports
 
 - ☘️ **[Subway Alumni](https://subwayalumni.com)** — Notre Dame football dashboard with automated news briefs.
-- 🏈 **[Gridiron Icons](https://secondrealm.github.io/gridiron-icons/)** — 266 logo-free college football helmets in SVG, PNG and JavaScript.
+- 🏈 **[Gridiron Icons](https://secondrealm.github.io/gridiron-icons/)** — 266 vintage-inspired college football helmets in SVG, PNG and JavaScript.
 - ⚾️ **[Baseball AMPS](https://baseballamps.com)** — Baseball analytics, metrics, performance, and statistics newsletter.
